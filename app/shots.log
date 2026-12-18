@@ -1,0 +1,41 @@
+== step 1: login
+== next
+shot 01_login 522x361
+shot 02_login_error
+== step 2: auth
+== next
+shot 03_main_employees 1422x891
+== next
+shot 04_main_search 1422x891
+== next
+shot 05_main_filter 1422x891
+== next
+shot 06_main_staffing 1422x891
+== next
+shot 07_main_vacations 1422x891
+== next
+shot 08_main_audit 1422x891
+== next
+shot 09_employee_new 922x711
+== next
+shot 10_employee_employment 922x711
+== next
+shot 11_filter 562x331
+== next
+shot 12_report_department 1322x811
+== next
+shot 13_report_vacations 1322x811
+== next
+shot 14_users 882x511
+== next
+shot 16_rowedit_new 682x297
+shot 17_context_menu 1422x891
+shot 18_dashboard 1102x751
+shot 19_history 982x671
+shot 20_global_search 982x631
+shot 21_order_dialog 722x551
+order generated: hire
+order generated: transfer
+order generated: dismissal
+order generated: vacation
+shot 15_about 562x411

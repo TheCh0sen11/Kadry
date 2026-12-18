@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "Jg18+Uesoyw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\TheChosenOne\\Desktop\\kurs\\app\\KadryApp\\KadryApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\TheChosenOne\\.nuget\\packages\\documentformat.openxml\\3.5.1\\documentformat.openxml.3.5.1.nupkg.sha512",
+    "C:\\Users\\TheChosenOne\\.nuget\\packages\\documentformat.openxml.framework\\3.5.1\\documentformat.openxml.framework.3.5.1.nupkg.sha512",
+    "C:\\Users\\TheChosenOne\\.nuget\\packages\\npgsql\\11.0.0\\npgsql.11.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
